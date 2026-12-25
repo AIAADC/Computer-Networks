@@ -126,3 +126,10 @@
 ---
 
 整理更新：2026-11-03 · [返回大三课程导航](https://github.com/AIAADC/Resources-for-junior-in-AIA)
+
+---
+
+## ✨ 高清重排真题与解析（双卷配套 v2.1）
+
+本课程对应的高清重排试卷（含偶数页无剧透**试题打印版**与 `11pt` 原卷直排**参考答案与详细解析**）已统一收录于：
+- [大三总仓 · 计算机网络/高清重排与详解（1 套，2 份 PDF）](https://github.com/AIAADC/Resources-for-junior-in-AIA/tree/main/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/%E9%AB%98%E6%B8%85%E9%87%8D%E6%8E%92%E4%B8%8E%E8%AF%A6%E8%A7%A3)
